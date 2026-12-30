@@ -6,6 +6,7 @@
 
 <h2>📃Certifications</h2>
 -[ALX Professional foundation]<br>{https://drive.google.com/file/d/1i6oI7jrNpCv2SJh5ZQiCYI9KaDJ85UB9/view?usp=sharing}
+-[ALX Professional cyber security Certification]<br> {https://drive.google.com/file/d/1Fs6RDLjyN4KSC7iGYILKhaB_lKh9FuUW/view?usp=sharing}
 
 <h2>📺 Popular YouTube Videos</h2>
 - [How to get into Cybersecurity Starting From Zero]<br>(https://www.youtube.com/watch?v=a83ASGn_V_s)
